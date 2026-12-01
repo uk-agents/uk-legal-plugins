@@ -2,6 +2,12 @@
 
 In-house commercial contracts workflows for UK-based teams: vendor agreement review, NDA triage, SaaS subscription review, renewal tracking, escalation routing, and business-stakeholder summaries. Built around English contract law (with jurisdiction notes for Scotland and Northern Ireland) and a team practice profile that gets written by a cold-start interview — the plugin learns *your* playbook, not a generic one.
 
+## Install
+
+```
+/plugin install commercial-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 **Every output is a draft for solicitor or barrister review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A legal professional reviews, verifies, and decides. Citations are tagged by source (uk-legal MCP, BAILII, legislation.gov.uk, govuk MCP, or model knowledge) so you know which ones came from a research tool and which ones need checking. Privilege markers are applied conservatively so nothing waives by accident. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
 
 ## Who this is for
@@ -137,7 +143,6 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/commercial-l
 commercial-legal-uk/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json
-├── CLAUDE.md                    # Your team practice profile — written by cold-start, edited by you
 ├── README.md
 ├── agents/
 │   ├── renewal-watcher.md

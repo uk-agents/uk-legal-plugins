@@ -2,6 +2,12 @@
 
 Learning mode, not answer mode. Socratic drilling that asks YOU questions and pushes back on sloppy reasoning. Case briefing, outline building, flashcards, IRAC/CILAC grading, cold-call prep, writing feedback that never rewrites for you, and exam forecasting from past lecturer exams. Calibrated to you — your modules, your qualification route, whether you want to be drilled or scaffolded.
 
+## Install
+
+```
+/plugin install law-student-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 Built for the UK legal education system: LLB, GDL (Graduate Diploma in Law / CPE), SQE1/SQE2, BPTC (Bar Professional Training Course), CILEx, and the Scottish Diploma in Professional Legal Practice (DPLP). Citations follow OSCOLA. Cases sourced from BAILII and legislation from legislation.gov.uk.
 
 **Every output is a study scaffold, not a model answer. The plugin structures your thinking, drills you Socratically, and flags what you got wrong. It doesn't write the outline, the brief, or the essay for you — that would defeat the purpose. Citations in study materials are tagged for verification.**

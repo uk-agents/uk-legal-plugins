@@ -2,6 +2,12 @@
 
 Watches UK regulatory feeds, diffs new rules and statutory instruments against your policy library, surfaces compliance gaps. Learns your materiality threshold so it doesn't alert on every regulator's blog post. Wired for legislation.gov.uk, GOV.UK consultations, the FCA Handbook, ICO enforcement, CMA decisions, Ofcom statements, and the full range of UK sector regulators.
 
+## Install
+
+```
+/plugin install regulatory-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 **Every output is a draft for attorney review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A lawyer reviews, verifies, and decides. Citations are tagged by source so you know which ones came from a research tool and which ones need checking. Privilege markers are applied conservatively so nothing waives by accident. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
 
 **FCA rules have force of law.** Gaps in FCA Handbook compliance are enforcement risks, not just policy gaps. This plugin treats FCA/PRA findings as regulatory obligations, not advisory guidance.

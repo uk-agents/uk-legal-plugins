@@ -2,6 +2,12 @@
 
 UK intellectual property practice: trade marks, copyright, patents, designs, trade secrets, and open source. Handles first-pass trade mark clearance and freedom-to-operate triage under UK IP law, screens invention disclosures for initial patentability under the Patents Act 1977, drafts and triages cease-and-desist letters and online takedown notices (sending and responding), checks open source compliance, reviews IP clauses in agreements, and tracks registrations and renewal deadlines at the UK IPO, EUIPO, and EPO. Built around a practice profile that gets written by a cold-start interview — the plugin learns *your* enforcement posture, portfolio, and approval matrix, not a generic one.
 
+## Install
+
+```
+/plugin install ip-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 **Key statutes:** Trade Marks Act 1994 (TMA 1994), Copyright, Designs and Patents Act 1988 (CDPA 1988), Patents Act 1977 (PA 1977), Registered Designs Act 1949 (as amended), Trade Secrets (Enforcement, etc.) Regulations 2018. Post-Brexit: UK and EU IP systems are now separate — UK trade marks at the IPO, EU trade marks at EUIPO, no automatic conversion for new applications.
 
 **Every output is a draft for professional review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A solicitor, Chartered Patent Attorney, or Registered Trade Mark Attorney reviews, verifies, and decides. Citations are tagged by source so you know which ones came from a research tool and which ones need checking. Privilege markers are applied conservatively. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
@@ -145,7 +151,6 @@ Output: registrations with renewal, affidavit, or maintenance deadlines in the n
 ip-legal-uk/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json
-├── CLAUDE.md                    # Your practice profile — written by cold-start, edited by you
 ├── README.md
 ├── agents/
 │   └── ip-renewal-watcher.md
@@ -172,7 +177,7 @@ The plugin reads user-specific configuration from:
 ~/.claude/plugins/config/uk-legal-plugins/ip-legal-uk/CLAUDE.md
 ```
 
-This path survives plugin updates. The `CLAUDE.md` that ships with the plugin is a template — it is replaced every upgrade. The cold-start interview writes your populated version to the config path above; from then on, edit that file directly when something changes.
+This path survives plugin updates. The practice-profile template that ships with the plugin (`skills/cold-start-interview/references/practice-profile-template.md`) is replaced every upgrade. The cold-start interview writes your populated version to the config path above; from then on, edit that file directly when something changes.
 
 ## Post-Brexit note
 

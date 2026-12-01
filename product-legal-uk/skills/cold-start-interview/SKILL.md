@@ -49,7 +49,7 @@ Read `~/.claude/plugins/config/uk-legal-plugins/product-legal-uk/CLAUDE.md`:
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
 - **Populated (no placeholders, no pause comment)** → already configured; skip unless `--redo`.
 
-The template structure lives at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed.
+The template structure lives at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed.
 
 If a CLAUDE.md exists at the old cache path `~/.claude/plugins/cache/uk-legal-plugins/product-legal-uk/*/CLAUDE.md` but not at the config path, copy it forward.
 

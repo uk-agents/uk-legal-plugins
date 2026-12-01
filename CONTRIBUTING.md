@@ -18,7 +18,7 @@ Every plugin in this repo ships with two layers of instruction:
 
 1. **`<plugin>/skills/<skill>/SKILL.md`** — what this specific skill does, step by
    step. The narrow, task-specific scaffold.
-2. **`<plugin>/CLAUDE.md`** — the shared guardrails and the practice profile.
+2. **`<plugin>/skills/cold-start-interview/references/practice-profile-template.md`** — the shared guardrails and the practice profile.
    "Scaffolding, not blinders," source-tag discipline, "verify user-stated legal
    facts," premise verification, destination check, cross-skill severity floor,
    pre-flight citation banner. The wide, plugin-level safety net.
@@ -71,11 +71,11 @@ Examples of this rule in practice:
 
 ## Workflow notes
 
-- **Read the plugin's `CLAUDE.md` before editing any skill in that plugin.** The
+- **Read the plugin's practice-profile template (`skills/cold-start-interview/references/practice-profile-template.md`) before editing any skill in that plugin.** The
   practice profile, the integrations table, the shared guardrails, and the
   decision-posture statement all shape what the skill should say and omit.
 - **Bump the plugin version on a material change.** Patch bumps for behavior
   additions; minor bumps for new skills or new required inputs.
 - **Validate before opening a PR.** Run `claude plugin validate .claude-plugin/marketplace.json` and `claude plugin validate <plugin>/` to check plugin manifests.
-- **Do not remove the shared guardrails from CLAUDE.md.** The net stays. The
+- **Do not remove the shared guardrails from the practice-profile template.** The net stays. The
   goal is a skill that doesn't need the net, not a plugin without one.

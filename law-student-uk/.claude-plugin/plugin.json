@@ -1,6 +1,6 @@
 {
   "name": "law-student-uk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Drills Socratically, briefs cases, builds outlines, runs SQE and LLB exam prep tuned to your subjects and qualification route, grades IRAC/CILAC practice, and plans the study schedule — without ever writing it for you. Built for the English, Welsh, Scottish, and Northern Irish legal education systems: LLB, GDL, SQE1/SQE2, BPTC, CILEx, and Scottish DPLP routes. Citations follow OSCOLA; cases sourced from BAILII and legislation from legislation.gov.uk.",
   "author": {
     "name": "uk-agents"
@@ -9,7 +9,25 @@
   "repository": "https://github.com/uk-agents/uk-legal-plugins",
   "license": "MIT",
   "displayName": "Law Student UK",
-  "category": "legal",
-  "keywords": ["uk-law", "legal", "sqe", "llb", "oscola", "irac", "case-brief", "law-exam", "legal-study"],
-  "tags": ["law-student", "sqe", "education", "legal"]
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "uk-law",
+    "legal",
+    "sqe",
+    "llb",
+    "oscola",
+    "irac",
+    "case-brief",
+    "law-exam",
+    "legal-study"
+  ],
+  "privacyPolicyUrl": "https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
+  "classification": {
+    "object_acted_on": [
+      "courses-lessons",
+      "reference-docs"
+    ],
+    "industry": "education",
+    "subject": "law"
+  }
 }

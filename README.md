@@ -284,7 +284,7 @@ These are reference templates. They get better when you tune them to how your te
 - **Edit the practice profile.** Your profile at `~/.claude/plugins/config/uk-legal-plugins/<plugin>/CLAUDE.md` survives plugin updates. Edit it directly for small fixes — a wrong escalation threshold, a new integration, a policy update.
 - **Re-run setup.** `/<plugin>:cold-start-interview` again for a full re-interview when your practice shifts materially (new jurisdiction, new CLM, new policy).
 - **Swap connectors.** Point `.mcp.json` at your CLM, DMS, eDiscovery platform, launch tracker, HRIS. Skills fall back gracefully when a connector isn't configured — no silent no-ops.
-- **Bring your playbook and templates.** Drop your terminology, house style, and branded templates into the plugin's `CLAUDE.md` and `references/`.
+- **Bring your playbook and templates.** Drop your terminology, house style, and branded templates into your practice profile (`~/.claude/plugins/config/uk-legal-plugins/<plugin>/CLAUDE.md`, written by cold-start) and `references/`.
 - **Fork skills for house style.** Every skill is a markdown file under `skills/`. Edit the steps, the gates, the output format.
 
 No build step. Everything is markdown and JSON.
@@ -493,15 +493,15 @@ The full map across all 11 plugins. The cold-start interview is the first thing 
 <plugin>/                         # 11 plugins
   .claude-plugin/plugin.json      # plugin manifest
   .mcp.json                       # MCP servers the plugin connects to
-  CLAUDE.md                       # practice-profile TEMPLATE (copied on cold-start)
   README.md                       # per-plugin docs
   skills/<name>/SKILL.md          # one skill per directory
+  skills/cold-start-interview/references/practice-profile-template.md  # practice-profile TEMPLATE
   agents/<name>.md                # scheduled / event-driven agents
   hooks/hooks.json                # hook config (optional)
 references/                       # shared templates (company profile, dashboard)
 ```
 
-Each plugin's `CLAUDE.md` is a template — the `cold-start-interview` skill copies it to `~/.claude/plugins/config/uk-legal-plugins/<plugin>/CLAUDE.md` on your machine.
+Each plugin's practice-profile template lives in its `cold-start-interview` skill, which writes your populated profile to `~/.claude/plugins/config/uk-legal-plugins/<plugin>/CLAUDE.md` on your machine.
 
 ---
 
@@ -527,3 +527,7 @@ Licensed under the [Apache License, Version 2.0](LICENSE).
 These plugins started as a UK-jurisdiction contribution to Anthropic's [`claude-for-legal`](https://github.com/anthropics/claude-for-legal) (PR #46). This repo is the standalone home, maintained as a published product for UK legal professionals.
 
 > Not affiliated with Anthropic. Built by the community as a UK-jurisdiction contribution to the Open Plugins ecosystem.
+
+## Privacy
+
+The plugins collect no data and run no hooks or telemetry. Connector calls go to the MCP servers listed in each plugin's `.mcp.json`. See the [privacy policy](PRIVACY.md).

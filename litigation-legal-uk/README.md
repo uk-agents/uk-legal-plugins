@@ -2,6 +2,12 @@
 
 In-house UK litigation counsel support for managing a portfolio of matters under English, Welsh, Scottish, and Northern Irish law. Cold-start captures your risk calibration, dispute landscape, and house style — the frame every matter is triaged against against CPR rules and UK court procedure. Uniform intake turns new matters into structured log entries and per-matter history files. Status rollups and deep-dive briefings read from the log.
 
+## Install
+
+```
+/plugin install litigation-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 Built for counsel who own many matters at once, most of which are run by external solicitors or instructed counsel (barristers). This plugin is a thinking partner, not a matter management system. If you have LawVu / SimpleLegal / Onit, this does not replace them — it sits alongside, as your structured reasoning layer.
 
 **Every output is a draft for solicitor/barrister review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A lawyer reviews, verifies, and decides. Citations are tagged by source so you know which ones came from the uk-legal MCP and which ones need checking. LPP markers are applied conservatively so nothing waives by accident. Consequential actions — issuing proceedings, sending, executing — are gated behind explicit confirmation.
@@ -89,7 +95,6 @@ The commands above run when you invoke them — for when you're working a matter
 
 ```
 litigation-legal-uk/
-├── CLAUDE.md                          # HOUSE practice profile — risk, landscape, style
 ├── matters/
 │   ├── _log.yaml                      # the portfolio ledger (one entry per matter)
 │   └── [matter-slug]/

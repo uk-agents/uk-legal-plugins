@@ -1,6 +1,6 @@
 {
   "name": "legal-clinic-uk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Runs UK law school clinics operating under SRA and BSB supervision rules — structured client intake, OSCOLA-annotated research roadmaps, jurisdiction-aware drafting for England & Wales, Scotland, and Northern Ireland, and semester handoffs — all gated through a supervising solicitor or barrister and the student practice framework.",
   "author": {
     "name": "uk-agents"
@@ -9,7 +9,25 @@
   "repository": "https://github.com/uk-agents/uk-legal-plugins",
   "license": "MIT",
   "displayName": "Legal Clinic UK",
-  "category": "legal",
-  "keywords": ["uk-law", "legal", "law-clinic", "sra", "bsb", "oscola", "supervised-practice", "clinical-legal-education"],
-  "tags": ["legal-clinic", "education", "uk-law", "legal"]
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "uk-law",
+    "legal",
+    "law-clinic",
+    "sra",
+    "bsb",
+    "oscola",
+    "supervised-practice",
+    "clinical-legal-education"
+  ],
+  "privacyPolicyUrl": "https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
+  "classification": {
+    "object_acted_on": [
+      "files-documents",
+      "reference-docs"
+    ],
+    "work_department": "Legal",
+    "industry": "legal",
+    "subject": "law"
+  }
 }

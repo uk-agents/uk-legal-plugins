@@ -330,7 +330,7 @@ Before committing the plugin config, re-read every captured answer. Catch contra
 
 ## Writing the practice profile
 
-Write using the template at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md` as the section scaffold. Fill every section captured; leave `[PLACEHOLDER]` for sections the user skipped. Date the footer.
+Write using the template at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md` as the section scaffold. Fill every section captured; leave `[PLACEHOLDER]` for sections the user skipped. Date the footer.
 
 **Section gating by role:**
 

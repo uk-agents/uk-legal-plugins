@@ -2,6 +2,12 @@
 
 In-house employment law workflows for UK practice: hiring review, termination review, policy drafting, handbook updates, jurisdiction-aware employment law Q&A. Built around a jurisdictional footprint learned at cold-start — the plugin knows which nations you operate in (England & Wales, Scotland, Northern Ireland) and what's different about each.
 
+## Install
+
+```
+/plugin install employment-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 **Every output is a draft for attorney review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A lawyer reviews, verifies, and decides. Citations are tagged by source so you know which ones came from a research tool and which ones need checking. Privilege markers are applied conservatively so nothing waives by accident. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
 
 ## Who this is for

@@ -36,7 +36,7 @@ Read `~/.claude/plugins/config/uk-legal-plugins/law-student-uk/CLAUDE.md`:
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
 - **Populated (no placeholders, no pause comment)** → already configured; skip unless `--redo`.
 
-The template structure lives at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed.
+The template structure lives at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed.
 
 ## Check for the shared company profile
 
@@ -243,7 +243,7 @@ Before committing the plugin config, re-read every captured answer in order. Cat
 
 ## Writing the practice profile
 
-Per the template at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`. Short — it's about one person.
+Per the template at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md`. Short — it's about one person.
 
 **LIMITED DATA flag:** if fewer than 10 materials were shared across the interview, add a `> LIMITED DATA` note at the top of the plugin config (under the written-on date), stating: "This practice profile was written from [N] materials. Downstream skills will operate but outputs will be thinner — the outline builder doesn't have your format yet, the exam forecast has thin signal on your lecturers, the IRAC grader won't know your writing patterns. Re-run `/law-student-uk:cold-start-interview --redo` after gathering more outlines, graded essays, or old exams to sharpen it."
 

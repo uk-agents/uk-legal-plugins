@@ -217,7 +217,7 @@ Skip if the user does not practise trade marks.
 
 ## Writing the practice profile
 
-Write the plugin config following the structure in `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`. Use their words where you can. This is a document *about their practice* that they will read and edit.
+Write the plugin config following the structure in `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md`. Use their words where you can. This is a document *about their practice* that they will read and edit.
 
 Write to `~/.claude/plugins/config/uk-legal-plugins/ip-legal-uk/CLAUDE.md` (create parent directories as needed).
 
