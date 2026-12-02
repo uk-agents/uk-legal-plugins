@@ -31,9 +31,10 @@ In `docs/`:
 <plugin>/                         # 11 plugins (employment-legal-uk, privacy-legal-uk, ...)
   .claude-plugin/plugin.json      # plugin manifest (name, version, description, author)
   .mcp.json                       # MCP servers the plugin connects to
-  CLAUDE.md                       # practice-profile TEMPLATE (see "Plugin CLAUDE.md" below)
   README.md                       # per-plugin docs
   skills/<name>/SKILL.md          # one skill per directory
+  skills/cold-start-interview/references/practice-profile-template.md
+                                  # practice-profile TEMPLATE (see below)
   agents/<name>.md                # subagent definitions
   hooks/hooks.json                # hook config (most plugins ship an empty stub)
   .gitignore
@@ -130,13 +131,29 @@ dead commands — the user types them and nothing happens. Refs to Claude Code
 built-ins (`/mcp`, `/plugin`) and to other plugins (`/<other-plugin>:<skill>`)
 are fine.
 
-### Plugin CLAUDE.md is a template, not project context
+### The practice-profile template lives in the cold-start skill
 
-Each `<plugin>/CLAUDE.md` is a practice-profile template that the
-`cold-start-interview` skill copies to `~/.claude/plugins/config/uk-legal-plugins/<plugin>/CLAUDE.md`
-on the user's machine. It is *not* loaded as project context when the plugin is
-installed — `claude plugin validate` warns about this and the warning is
-expected. Don't "fix" it by moving the content into a skill.
+Each plugin's practice-profile template is at
+`<plugin>/skills/cold-start-interview/references/practice-profile-template.md`. The
+`cold-start-interview` skill uses it as the scaffold and writes the populated
+profile to `~/.claude/plugins/config/uk-legal-plugins/<plugin>/CLAUDE.md` on the
+user's machine. Do not put a `CLAUDE.md` at a plugin root: it is never loaded
+when the plugin is installed, and the plugin directory check flags it
+(`ROOT_CLAUDE_MD`).
+
+### No undisclosed behaviour
+
+Do not ship debug or logging hooks, telemetry, or MCP servers a plugin's
+skills don't use. The directory security scan flags behaviour a plugin doesn't
+disclose or need ("Undisclosed behavior"). Anything a plugin sends off the
+machine must be listed in `PRIVACY.md` and the plugin README.
+
+### Directory listing fields
+
+Each `plugin.json` carries `icon` (`./.claude-plugin/icon.png`, square PNG,
+512-2048 px, under 2 MB), `privacyPolicyUrl`, and a `classification` block.
+`category` and `tags` belong on the plugin's entry in `marketplace.json`, not in
+`plugin.json`, and not at the top level of `marketplace.json`.
 
 ### Formatting
 

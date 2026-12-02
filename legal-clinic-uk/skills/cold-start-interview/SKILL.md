@@ -258,7 +258,7 @@ Before committing the practice profile to the plugin config, re-read every captu
 
 ## Writing the practice profile
 
-Per the CLAUDE.md template. Key sections:
+Per the practice-profile template at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md`. Key sections:
 
 - **Clinic profile** — name, school, practice areas, jurisdiction (E&W / Scotland / NI), student count
 - **Supervision style** — which of the three models, and flag triggers if applicable; confirm SRA/BSB compliance

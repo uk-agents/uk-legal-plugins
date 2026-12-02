@@ -23,25 +23,12 @@
       "url": "https://uk-due-diligence-mcp.fly.dev/mcp",
       "title": "UK Due Diligence",
       "description": "Companies House, Charity Commission, HMLR Land Registry, The Gazette (insolvency notices), and HMRC VAT register."
-    },
-    "whatdotheyknow": {
-      "type": "http",
-      "url": "https://whatdotheyknow-mcp.fly.dev/mcp",
-      "title": "WhatDoTheyKnow",
-      "description": "WhatDoTheyKnow FOI request data — search and read public Freedom of Information requests and responses."
-    },
-    "property": {
-      "type": "http",
-      "url": "https://property-shared.fly.dev/mcp",
-      "title": "UK Property",
-      "description": "UK property data — comparable sales, EPC certificates, rental yields, SDLT calculations, planning search, and property report generation."
     }
   },
   "recommendedCategories": [
     "legal-research",
     "legislation",
     "case-law",
-    "foi",
     "documents",
     "hris",
     "email"

@@ -1,6 +1,6 @@
 {
   "name": "employment-legal-uk",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Reviews hires and terminations for UK employment law risk flags, classifies workers across the employee/worker/self-employed spectrum, tracks statutory leave deadlines before they're missed, runs internal investigations, and drafts policies with jurisdiction supplements for England & Wales, Scotland, and Northern Ireland.",
   "author": {
     "name": "uk-agents"
@@ -9,7 +9,25 @@
   "repository": "https://github.com/uk-agents/uk-legal-plugins",
   "license": "MIT",
   "displayName": "Employment Legal UK",
-  "category": "legal",
-  "keywords": ["uk-law", "legal", "employment-law", "ir35", "worker-classification", "statutory-leave", "dismissal", "uk-employment"],
-  "tags": ["employment", "hr", "uk-law", "legal"]
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "uk-law",
+    "legal",
+    "employment-law",
+    "ir35",
+    "worker-classification",
+    "statutory-leave",
+    "dismissal",
+    "uk-employment"
+  ],
+  "privacyPolicyUrl": "https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
+  "classification": {
+    "object_acted_on": [
+      "files-documents",
+      "reference-docs"
+    ],
+    "work_department": "Legal",
+    "industry": "legal",
+    "subject": "law"
+  }
 }

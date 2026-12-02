@@ -35,7 +35,7 @@ Read `~/.claude/plugins/config/uk-legal-plugins/employment-legal-uk/CLAUDE.md`:
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
 - **Populated (no placeholders, no pause comment)** → already configured; skip unless `--redo`.
 
-The template structure lives at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed. If a CLAUDE.md exists at the old cache path `~/.claude/plugins/cache/uk-legal-plugins/employment-legal-uk/*/CLAUDE.md` but not here, copy it forward.
+The template structure lives at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed. If a CLAUDE.md exists at the old cache path `~/.claude/plugins/cache/uk-legal-plugins/employment-legal-uk/*/CLAUDE.md` but not here, copy it forward.
 
 ## Check for the shared company profile
 
@@ -178,7 +178,7 @@ Then report findings in this form:
 
 #### Write to the config CLAUDE.md
 
-Write `## Who's using this`, `## Available integrations`, and `## Outputs` sections immediately after the first section of the config-path CLAUDE.md (the plugin config) per the template in `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`. These drive work-product header choice and feature-fallback behavior across every skill in this plugin.
+Write `## Who's using this`, `## Available integrations`, and `## Outputs` sections immediately after the first section of the config-path CLAUDE.md (the plugin config) per the template in `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md`. These drive work-product header choice and feature-fallback behavior across every skill in this plugin.
 
 ### Part 1: The footprint (2-3 min)
 
@@ -269,7 +269,7 @@ Don't invent rules for jurisdictions they didn't name. If they have one employee
 
 ## Writing the practice profile
 
-Per the template structure at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`. Write the completed practice profile to the plugin config, creating parent directories as needed. Key sections: jurisdictional footprint, hiring/termination review triggers, high-risk flags, the jurisdiction-specific escalation table.
+Per the template structure at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md`. Write the completed practice profile to the plugin config, creating parent directories as needed. Key sections: jurisdictional footprint, hiring/termination review triggers, high-risk flags, the jurisdiction-specific escalation table.
 
 ## After writing
 

@@ -302,7 +302,7 @@ Ask two things in order:
 
 ## Writing the practice profile
 
-Write the plugin config per the template in `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md`. Use their words where you can. UK-specific structure:
+Write the plugin config per the template in `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md`. Use their words where you can. UK-specific structure:
 
 - `**Jurisdiction footprint:**` line in `## Who we are`
 - `**Legal contact:**` (not "attorney contact") in `## Who's using this`

@@ -5,11 +5,6 @@
   "owner": {
     "name": "uk-agents"
   },
-  "homepage": "https://bouch.dev/products/uk-legal-plugins",
-  "repository": "https://github.com/uk-agents/uk-legal-plugins",
-  "license": "MIT",
-  "category": "legal",
-  "tags": ["uk", "legal", "law", "compliance", "open-source"],
   "plugins": [
     {
       "name": "ai-governance-legal-uk",
@@ -19,7 +14,23 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/ai-governance-legal-uk",
-      "keywords": ["uk-law", "legal", "ai-governance", "ai-regulation", "uk-gdpr", "dpa-2018", "online-safety-act", "ai-impact-assessment"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "ai-governance",
+        "ai-regulation",
+        "uk-gdpr",
+        "dpa-2018",
+        "online-safety-act",
+        "ai-impact-assessment"
+      ],
+      "category": "legal",
+      "tags": [
+        "ai",
+        "governance",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "commercial-legal-uk",
@@ -29,7 +40,23 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/commercial-legal-uk",
-      "keywords": ["uk-law", "legal", "contracts", "nda", "saas", "commercial-law", "english-law", "vendor-agreements"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "contracts",
+        "nda",
+        "saas",
+        "commercial-law",
+        "english-law",
+        "vendor-agreements"
+      ],
+      "category": "legal",
+      "tags": [
+        "commercial",
+        "contracts",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "corporate-legal-uk",
@@ -39,7 +66,23 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/corporate-legal-uk",
-      "keywords": ["uk-law", "legal", "ma-diligence", "companies-act-2006", "companies-house", "takeover-code", "board-minutes", "psc-register"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "ma-diligence",
+        "companies-act-2006",
+        "companies-house",
+        "takeover-code",
+        "board-minutes",
+        "psc-register"
+      ],
+      "category": "legal",
+      "tags": [
+        "corporate",
+        "ma",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "employment-legal-uk",
@@ -49,7 +92,23 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/employment-legal-uk",
-      "keywords": ["uk-law", "legal", "employment-law", "ir35", "worker-classification", "statutory-leave", "dismissal", "uk-employment"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "employment-law",
+        "ir35",
+        "worker-classification",
+        "statutory-leave",
+        "dismissal",
+        "uk-employment"
+      ],
+      "category": "legal",
+      "tags": [
+        "employment",
+        "hr",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "ip-legal-uk",
@@ -59,7 +118,24 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/ip-legal-uk",
-      "keywords": ["uk-law", "legal", "trade-marks", "copyright", "patents", "designs", "uk-ipo", "cdpa-1988", "trade-marks-act-1994"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "trade-marks",
+        "copyright",
+        "patents",
+        "designs",
+        "uk-ipo",
+        "cdpa-1988",
+        "trade-marks-act-1994"
+      ],
+      "category": "legal",
+      "tags": [
+        "ip",
+        "intellectual-property",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "law-student-uk",
@@ -69,7 +145,24 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/law-student-uk",
-      "keywords": ["uk-law", "legal", "sqe", "llb", "oscola", "irac", "case-brief", "law-exam", "legal-study"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "sqe",
+        "llb",
+        "oscola",
+        "irac",
+        "case-brief",
+        "law-exam",
+        "legal-study"
+      ],
+      "category": "legal",
+      "tags": [
+        "law-student",
+        "sqe",
+        "education",
+        "legal"
+      ]
     },
     {
       "name": "legal-clinic-uk",
@@ -79,7 +172,23 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/legal-clinic-uk",
-      "keywords": ["uk-law", "legal", "law-clinic", "sra", "bsb", "oscola", "supervised-practice", "clinical-legal-education"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "law-clinic",
+        "sra",
+        "bsb",
+        "oscola",
+        "supervised-practice",
+        "clinical-legal-education"
+      ],
+      "category": "legal",
+      "tags": [
+        "legal-clinic",
+        "education",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "litigation-legal-uk",
@@ -89,7 +198,24 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/litigation-legal-uk",
-      "keywords": ["uk-law", "legal", "cpr", "litigation", "lba", "skeleton-argument", "lpp", "claim-chart", "english-procedure"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "cpr",
+        "litigation",
+        "lba",
+        "skeleton-argument",
+        "lpp",
+        "claim-chart",
+        "english-procedure"
+      ],
+      "category": "legal",
+      "tags": [
+        "litigation",
+        "cpr",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "privacy-legal-uk",
@@ -99,7 +225,24 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/privacy-legal-uk",
-      "keywords": ["uk-law", "legal", "uk-gdpr", "dpa-2018", "dpia", "dsar", "pecr", "ico", "data-protection"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "uk-gdpr",
+        "dpa-2018",
+        "dpia",
+        "dsar",
+        "pecr",
+        "ico",
+        "data-protection"
+      ],
+      "category": "legal",
+      "tags": [
+        "privacy",
+        "data-protection",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "product-legal-uk",
@@ -109,7 +252,24 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/product-legal-uk",
-      "keywords": ["uk-law", "legal", "consumer-protection", "asa", "cap-code", "cma", "mhra", "online-safety-act", "dmcc-act"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "consumer-protection",
+        "asa",
+        "cap-code",
+        "cma",
+        "mhra",
+        "online-safety-act",
+        "dmcc-act"
+      ],
+      "category": "legal",
+      "tags": [
+        "product",
+        "consumer-law",
+        "uk-law",
+        "legal"
+      ]
     },
     {
       "name": "regulatory-legal-uk",
@@ -119,7 +279,25 @@
         "name": "uk-agents"
       },
       "homepage": "https://bouch.dev/products/uk-legal-plugins/regulatory-legal-uk",
-      "keywords": ["uk-law", "legal", "fca", "ico", "cma", "ofcom", "pra", "regulatory-feeds", "policy-diff", "hmrc"]
+      "keywords": [
+        "uk-law",
+        "legal",
+        "fca",
+        "ico",
+        "cma",
+        "ofcom",
+        "pra",
+        "regulatory-feeds",
+        "policy-diff",
+        "hmrc"
+      ],
+      "category": "legal",
+      "tags": [
+        "regulatory",
+        "compliance",
+        "uk-law",
+        "legal"
+      ]
     }
   ]
 }

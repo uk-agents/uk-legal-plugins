@@ -4,6 +4,12 @@ In-house AI governance counsel workflows for UK law: use case triage, AI impact 
 vendor AI review, and regulation-to-policy gap analysis. Built around a team practice profile
 learned from your AI policy, a reference impact assessment, and your key vendor AI agreements.
 
+## Install
+
+```
+/plugin install ai-governance-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 Covers the UK's pro-innovation regulatory framework: ICO AI guidance, UK GDPR / DPA 2018 automated
 decision-making rights, CMA AI Foundation Models review, FCA AI model risk requirements, Online Safety Act 2023
 (Ofcom), DSIT's sector-regulator-led approach, MHRA AI as a Medical Device, and Cabinet Office public
@@ -149,7 +155,6 @@ question to answer there.
 
 ```
 ai-governance-legal-uk/
-├── CLAUDE.md
 ├── README.md
 ├── references/
 │   └── currency-watch.md

@@ -2,6 +2,12 @@
 
 In-house and private-practice UK data-protection workflows under UK GDPR and the Data Protection Act 2018: DPIA generation following the ICO template, DPA review (Art.28 processor obligations, IDTA/UK Addendum for international transfers), DSAR response within the 1-month statutory deadline, lawful-basis and Children's Code triage, PECR and NIS compliance, and ICO-focused regulatory gap analysis.
 
+## Install
+
+```
+/plugin install privacy-legal-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 **Primary legislation:** UK GDPR (retained EU law, as amended) · Data Protection Act 2018 · Privacy and Electronic Communications Regulations 2003 (PECR) · Network and Information Systems Regulations 2018 · Online Safety Act 2023
 
 **Regulator:** ICO (Information Commissioner's Office)
@@ -138,7 +144,6 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/privacy-lega
 privacy-legal-uk/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json
-├── CLAUDE.md
 ├── README.md
 ├── hooks/hooks.json
 ├── logs/.gitkeep

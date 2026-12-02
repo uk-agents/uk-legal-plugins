@@ -51,7 +51,7 @@ Read `~/.claude/plugins/config/uk-legal-plugins/ai-governance-legal-uk/CLAUDE.md
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
 - **Populated (no placeholders, no pause comment)** → already configured; skip unless `--redo`.
 
-The template structure lives at `${CLAUDE_PLUGIN_ROOT}/CLAUDE.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed.
+The template structure lives at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md` — use it as the section scaffold. Write the completed practice profile to the config path, creating parent directories as needed.
 
 If a CLAUDE.md exists at the old cache path `~/.claude/plugins/cache/uk-legal-plugins/ai-governance-legal-uk/*/CLAUDE.md` but not at the config path, copy it forward to the config path before proceeding.
 
@@ -330,7 +330,7 @@ If they have no seed documents:
 
 ## Writing the practice profile
 
-Use the CLAUDE.md template from the plugin root as the scaffold. Write to `~/.claude/plugins/config/uk-legal-plugins/ai-governance-legal-uk/CLAUDE.md`.
+Use the practice-profile template at `${CLAUDE_PLUGIN_ROOT}/skills/cold-start-interview/references/practice-profile-template.md` as the scaffold. Write to `~/.claude/plugins/config/uk-legal-plugins/ai-governance-legal-uk/CLAUDE.md`.
 
 Key differences from the US template:
 - In `## Company profile`, `**Regulatory footprint:**` should reflect UK-specific regimes: UK GDPR / DPA 2018, ICO AI guidance, CMA, FCA/PRA (if applicable), Ofcom/OSA 2023 (if applicable), MHRA (if applicable), EU AI Act (if EU nexus only).

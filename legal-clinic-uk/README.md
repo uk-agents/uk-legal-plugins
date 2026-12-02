@@ -2,6 +2,12 @@
 
 *Supercharging access to justice through AI-enabled clinical legal education — built for the SRA and BSB supervision framework.*
 
+## Install
+
+```
+/plugin install legal-clinic-uk --marketplace uk-agents/uk-legal-plugins
+```
+
 A plugin for UK law school clinics — the institutions where law students, supervised by solicitors or barristers, provide free legal services to people who cannot afford representation. Housing, immigration, employment, family law, consumer protection, criminal defence, civil rights, benefits, debt.
 
 **Every output is a draft for student analysis and supervising solicitor/barrister review — marked, gated, and logged. The plugin scaffolds the work; a student reasons through it; a supervising solicitor or barrister reviews. Nothing leaves the clinic without going through the supervision model the supervisor set at setup.**
@@ -159,7 +165,6 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/legal-clinic
 legal-clinic-uk/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json                          # uk-legal, govuk, uk-due-diligence
-├── CLAUDE.md                          # Supervisor's clinic config — written by cold-start
 ├── README.md
 ├── deadlines.yaml                     # operational deadline ledger
 ├── skills/                            # each skill is also the slash command /legal-clinic-uk:<skill>
