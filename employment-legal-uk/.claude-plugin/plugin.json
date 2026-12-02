@@ -1,7 +1,7 @@
 {
   "name": "employment-legal-uk",
-  "version": "1.0.3",
-  "description": "Reviews hires and terminations for UK employment law risk flags, classifies workers across the employee/worker/self-employed spectrum, tracks statutory leave deadlines before they're missed, runs internal investigations, and drafts policies with jurisdiction supplements for England & Wales, Scotland, and Northern Ireland.",
+  "version": "1.0.4",
+  "description": "Reviews hires and terminations for UK employment law risk flags, classifies workers across the employee/worker/self-employed spectrum, tracks statutory leave deadlines before they're missed, runs internal investigations, and drafts policies with jurisdiction supplements for England & Wales, Scotland, and Northern Ireland. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },

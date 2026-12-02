@@ -178,3 +178,7 @@ A draft or triage with unresolved markers is not final, regardless of how polish
 ## Testing & QA
 
 Every skill output is a draft. Before relying on any cite, run a verification pass: check each case, statute, and regulation against the uk-legal MCP, BAILII (bailii.org), legislation.gov.uk, or the courts and tribunals service for accuracy, good-law status, and subsequent history. Source tags on each citation show where the cite came from; `[model knowledge — verify]` tags carry higher fabrication risk and should be checked first.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

@@ -115,3 +115,7 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/corporate-le
 - PSC register: mandatory for all UK companies; review and update whenever a registrable change occurs. Threshold: 25%+ shares / voting rights / right to appoint majority of directors / significant influence or control.
 - Charge registration: 21-day window from creation (CA2006 s.870); unregistered charges void against insolvency officeholders and creditors. Scottish charges: also register at Scottish Registers if over Scottish property.
 - Dormant company accounts: small dormant subsidiaries may file dormant accounts (CA2006 s.480); check eligibility before triggering full statutory audit.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

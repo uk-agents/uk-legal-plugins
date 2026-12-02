@@ -145,8 +145,6 @@ privacy-legal-uk/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json
 ├── README.md
-├── hooks/hooks.json
-├── logs/.gitkeep
 ├── references/currency-watch.md
 └── skills/
     ├── cold-start-interview/
@@ -169,3 +167,7 @@ privacy-legal-uk/
 - Gap analysis (`reg-gap-analysis`) handles incoming regulations including ICO guidance updates. Policy monitor handles internal practice drift. Different tools for different directions of change.
 - Policy monitor requires an outputs folder to be configured (set during setup) for the sweep to work. Direct-query mode works without it.
 - The plugin tracks UK/EU post-Brexit divergence: UK adequacy decisions, IDTA vs. EU SCCs, ICO vs. EDPB guidance divergence. Flag cross-border matters with both UK and EU data subjects for dual-regime analysis.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

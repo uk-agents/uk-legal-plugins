@@ -1,7 +1,7 @@
 {
   "name": "law-student-uk",
-  "version": "1.0.1",
-  "description": "Drills Socratically, briefs cases, builds outlines, runs SQE and LLB exam prep tuned to your subjects and qualification route, grades IRAC/CILAC practice, and plans the study schedule — without ever writing it for you. Built for the English, Welsh, Scottish, and Northern Irish legal education systems: LLB, GDL, SQE1/SQE2, BPTC, CILEx, and Scottish DPLP routes. Citations follow OSCOLA; cases sourced from BAILII and legislation from legislation.gov.uk.",
+  "version": "1.0.2",
+  "description": "Drills Socratically, briefs cases, builds outlines, runs SQE and LLB exam prep tuned to your subjects and qualification route, grades IRAC/CILAC practice, and plans the study schedule — without ever writing it for you. Built for the English, Welsh, Scottish, and Northern Irish legal education systems: LLB, GDL, SQE1/SQE2, BPTC, CILEx, and Scottish DPLP routes. Citations follow OSCOLA; cases sourced from BAILII and legislation from legislation.gov.uk. Data: research lookups (search terms, citations, company names) go to the UK Legal and GOV.UK MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Documents and messages go to Slack and Google Drive only if you connect them and only when you ask. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },

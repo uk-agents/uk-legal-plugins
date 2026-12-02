@@ -1,7 +1,7 @@
 {
   "name": "commercial-legal-uk",
-  "version": "1.0.1",
-  "description": "Reviews vendor agreements, NDAs, and SaaS subscriptions against your sales-side or purchasing-side playbook under English contract law, tracks renewals and cancel-by deadlines before they're missed, routes escalations to the right approver (including CMA, FCA, and ICO referrals where required), and translates reviews into summaries business stakeholders will actually read. Covers England & Wales, Scotland, and Northern Ireland — with jurisdiction notes where Scots law diverges from English law.",
+  "version": "1.0.2",
+  "description": "Reviews vendor agreements, NDAs, and SaaS subscriptions against your sales-side or purchasing-side playbook under English contract law, tracks renewals and cancel-by deadlines before they're missed, routes escalations to the right approver (including CMA, FCA, and ICO referrals where required), and translates reviews into summaries business stakeholders will actually read. Covers England & Wales, Scotland, and Northern Ireland — with jurisdiction notes where Scots law diverges from English law. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Documents and messages go to Ironclad, DocuSign, iManage, Definely, Slack and Google Drive only if you connect them and only when you ask. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },

@@ -254,7 +254,7 @@ Each plugin's `.mcp.json` already lists the connectors it uses. You authorise th
 | Connector | Source | Plugins |
 |---|---|---|
 | **[UK Legal MCP](https://github.com/paulieb89/uk-legal-mcp)** | TNA Find Case Law, BAILII, legislation.gov.uk, Hansard, HMRC, OSCOLA | all 11 (primary research) |
-| **[BAILII MCP](https://github.com/paulieb89/bailii-mcp)** | BAILII — runs locally (BAILII blocks cloud IPs) | optional supplement for `litigation-legal-uk`, `law-student-uk`, `legal-clinic-uk` |
+| **[BAILII MCP](https://github.com/paulieb89/bailii-mcp)** | BAILII — runs locally (BAILII blocks cloud IPs). Not bundled with any plugin; add it yourself with `/mcp` if you want it | optional supplement for `litigation-legal-uk`, `law-student-uk`, `legal-clinic-uk`, `employment-legal-uk` |
 | **[UK Due Diligence MCP](https://github.com/paulieb89/uk-due-diligence-mcp)** | Companies House, corporate research, compliance | `corporate-legal-uk`, `commercial-legal-uk` |
 | **[GOV.UK MCP](https://github.com/paulieb89/govuk-mcp)** | GOV.UK search, content, organisations, postcodes | `regulatory-legal-uk`, `product-legal-uk`, `ai-governance-legal-uk` |
 | **[WhatDoTheyKnow MCP](https://github.com/paulieb89/whatdotheyknow-mcp)** | FOI request data | `regulatory-legal-uk`, `litigation-legal-uk` (public-body matters) |
@@ -497,7 +497,6 @@ The full map across all 11 plugins. The cold-start interview is the first thing 
   skills/<name>/SKILL.md          # one skill per directory
   skills/cold-start-interview/references/practice-profile-template.md  # practice-profile TEMPLATE
   agents/<name>.md                # scheduled / event-driven agents
-  hooks/hooks.json                # hook config (optional)
 references/                       # shared templates (company profile, dashboard)
 ```
 

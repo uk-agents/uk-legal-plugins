@@ -6,12 +6,6 @@
       "title": "UK Legal",
       "description": "UK case law (TNA Find Case Law), legislation (legislation.gov.uk), Hansard, Bills, Parliamentary Votes, Committees, HMRC guidance, and OSCOLA citation parsing."
     },
-    "bailii": {
-      "type": "stdio",
-      "command": "bailii-mcp",
-      "title": "BAILII",
-      "description": "British and Irish Legal Information Institute — full-text case law search and judgment retrieval. Must run locally (BAILII blocks cloud IPs)."
-    },
     "govuk": {
       "type": "http",
       "url": "https://govuk-mcp.fly.dev/mcp",
@@ -24,13 +18,5 @@
       "title": "UK Due Diligence",
       "description": "Companies House, Charity Commission, HMLR Land Registry, The Gazette (insolvency notices), and HMRC VAT register."
     }
-  },
-  "recommendedCategories": [
-    "legal-research",
-    "legislation",
-    "case-law",
-    "documents",
-    "hris",
-    "email"
-  ]
+  }
 }

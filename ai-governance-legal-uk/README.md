@@ -183,3 +183,7 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/ai-governanc
 - Builder and deployer obligations are treated separately. If you're both, the skills ask which hat you're wearing for each task.
 - Gap analysis is manual (you point it at a regulation or guidance doc). For automated monitoring, pair with the `regulatory-legal-uk` plugin, if the plugin is installed.
 - The EU AI Act section of the practice profile applies only where the company has EU nexus. The cold-start interview asks about this explicitly.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).
