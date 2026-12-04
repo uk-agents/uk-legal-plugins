@@ -71,9 +71,14 @@ For each regulator in the watchlist, pull from the configured feed. Primary UK s
 - `legislation_get_toc` — table of contents for a specific Act or SI
 - `legislation_get_section` — read a specific section
 - `bills_search_bills` / `bills_get_bill` — UK parliamentary bills and stages
-- `hmrc_search_guidance` — HMRC guidance search
-- `case_law_search` — Find Case Law (TNA) judgments
-- `committees_search_evidence` — Select Committee evidence submissions
+- `hmrc_search_guidance` — HMRC guidance search; `hmrc_get_manual_page` — read a specific HMRC internal manual page
+- `case_law_search` — Find Case Law (TNA) judgments; `case_law_grep_judgment` — full-text grep within a judgment
+- `judgment_get_header` / `judgment_get_index` / `judgment_get_paragraph` — read a specific judgment section precisely
+- `committees_search_evidence` / `committees_get_committee` / `committees_search_businesses` — Select Committee evidence, committee profiles, committee business items
+- `parliament_search_petitions` — UK parliamentary e-petitions on regulatory issues
+- `parliament_get_debate_divisions` — divisions that occurred in a specific debate
+- `votes_search_divisions` / `votes_get_division` — search Commons/Lords division records; full division with member votes
+- `citations_parse` / `citations_resolve` / `citations_format_oscola` — OSCOLA citation verification and formatting
 
 **govuk MCP primary functions:**
 - `govuk_search` — search GOV.UK content

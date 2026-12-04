@@ -21,8 +21,11 @@ Sources flagged ⚠️ have been reported as unreliable, subject to change, or w
 | legislation.gov.uk — New Legislation | `https://www.legislation.gov.uk/new.rss` | RSS | All new UK Acts, SIs, SSIs (Scotland), WSIs (Wales), NISRs (NI) | None | Filter by `type=uksi` for SIs only. The uk-legal MCP `legislation_search` gives more structured results. |
 | legislation.gov.uk — SI search API | `https://www.legislation.gov.uk/search?type=uksi&sort=new` | HTML/JSON | Statutory Instruments by type and date | None | Use via uk-legal MCP `legislation_search` for structured search; direct URL for browsing. |
 | UK Parliament Bills | `https://bills.parliament.uk/rss/publicbills.rss` | RSS | Public Bills before Parliament | None | Also available via uk-legal MCP `bills_search_bills`. Covers both Commons and Lords bills. |
-| UK Parliament Hansard | uk-legal MCP | API | Debates, Written Statements, Oral Questions | None | Use `parliament_search_hansard` via uk-legal MCP. Full text available. |
-| UK Parliament Select Committees | uk-legal MCP | API | Committee inquiries, evidence, reports | None | Use `committees_search_committees` and `committees_search_evidence` via uk-legal MCP. |
+| UK Parliament Hansard | uk-legal MCP | API | Debates, Written Statements, Oral Questions | None | Use `parliament_search_hansard` via uk-legal MCP. Full text available. Use `parliament_get_debate_contributions` to fetch all contributions within a specific debate. Use `parliament_lookup_by_column` to resolve a Hansard column reference. |
+| UK Parliament Members | uk-legal MCP | API | MP and Lord data, interests, debate history | None | Use `parliament_find_member` to look up an MP or Lord by name; `parliament_member_debates` for their debate history; `parliament_member_interests` for registered interests; `parliament_policy_position_summary` for a Hansard-derived policy summary. |
+| UK Parliament Petitions | uk-legal MCP | API | UK Parliamentary e-petitions | None | Use `parliament_search_petitions` via uk-legal MCP. Useful for tracking petitions related to regulatory issues. |
+| UK Parliament Votes and Divisions | uk-legal MCP | API | Commons and Lords division records | None | Use `votes_search_divisions` to search division records; `votes_get_division` for a full division with member votes. Use `parliament_get_debate_divisions` to find divisions within a specific debate. |
+| UK Parliament Select Committees | uk-legal MCP | API | Committee inquiries, evidence, reports, committee business | None | Use `committees_search_committees`, `committees_search_evidence`, `committees_get_committee` (full committee profile by slug), and `committees_search_businesses` via uk-legal MCP. |
 | Written Ministerial Statements | `https://www.parliament.uk/business/publications/written-questions-answers-statements/written-statements/?page=1` | HTML | Ministerial statements (can change policy without a formal consultation) | None | ⚠️ No direct RSS. Monitor via uk-legal MCP Hansard search or govuk MCP. |
 | House of Lords Secondary Legislation Scrutiny Committee | `https://www.parliament.uk/business/committees/committees-a-z/lords-select/secondary-legislation-scrutiny-committee/` | HTML | Scrutiny of SIs; flags "interesting" SIs | None | ⚠️ No public RSS. Important for catching problematic SIs before they come into force. |
 
@@ -84,7 +87,7 @@ Sources flagged ⚠️ have been reported as unreliable, subject to change, or w
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
 |---|---|---|---|---|---|
-| HMRC Technical Guidance | uk-legal MCP `hmrc_search_guidance` | API | VAT notices, Making Tax Digital, technical guidance | None | Best accessed via uk-legal MCP `hmrc_search_guidance` for structured search. |
+| HMRC Technical Guidance | uk-legal MCP `hmrc_search_guidance` | API | VAT notices, Making Tax Digital, technical guidance | None | Best accessed via uk-legal MCP `hmrc_search_guidance` for structured search. Use `hmrc_get_manual_page` to read a specific page from HMRC's internal manuals. |
 | HMRC VAT Rate lookup | uk-legal MCP `hmrc_get_vat_rate` | API | Current UK VAT rates by category | None | Real-time via uk-legal MCP. |
 | HMRC MTD Status | uk-legal MCP `hmrc_check_mtd_status` | API | Making Tax Digital status by tax type | None | Real-time via uk-legal MCP. |
 | HMRC Policy Papers | `https://www.gov.uk/government/organisations/hm-revenue-customs.atom` | Atom | Policy consultations, guidance | None | Accessible via govuk MCP. |
@@ -129,6 +132,23 @@ Sources flagged ⚠️ have been reported as unreliable, subject to change, or w
 | European Commission Press Corner | `https://ec.europa.eu/commission/presscorner/` | RSS + email | DSA, DMA, AI Act, DORA implementing acts | None | Relevant for UK firms with EU presence tracking post-Brexit regulatory divergence. |
 | EUR-Lex (OJ) | `https://eur-lex.europa.eu/` | Webservice + RSS by search | Official Journal publications | Key (free) | Use to track EU secondary legislation that UK may need to diverge from or align with. |
 | OECD AI Policy Observatory | `https://oecd.ai/en/` | HTML + newsletter | National AI policies, OECD guidance | None | Relevant for tracking international AI regulation alongside UK DSIT consultations. |
+
+---
+
+## uk-legal MCP — Judgment Reading and Citation Tools
+
+The uk-legal MCP provides deep-read tools for case law and OSCOLA citations. These are not feed sources but are used in the enrichment step (Step 3) when a judgment returned by `case_law_search` needs to be read or cited precisely.
+
+| Tool | Purpose | When to use |
+|---|---|---|
+| `case_law_grep_judgment` | Full-text grep within a specific judgment | Find the specific passage in a judgment that is relevant to the regulatory issue |
+| `judgment_get_header` | Fetch judgment header/metadata by neutral citation | Confirm the judgment details (court, date, parties, outcome) before citing |
+| `judgment_get_index` | List paragraphs/sections in a judgment | Navigate a long judgment to find the relevant section |
+| `judgment_get_paragraph` | Read a specific paragraph by number | Read the precise holding or ratio before quoting |
+| `citations_parse` | Parse an OSCOLA citation string into structured fields | Verify that a citation from a feed or secondary source is well-formed |
+| `citations_resolve` | Resolve a citation to a canonical URL/record | Get the authoritative link for a case cited in a regulatory item |
+| `citations_format_oscola` | Format a citation in OSCOLA style | Produce a correctly-formatted OSCOLA citation for a digest or memo |
+| `citations_network` | Expand a case citation to its citing/cited-by network | Assess whether a judgment has been followed, distinguished, or overruled |
 
 ---
 
