@@ -162,7 +162,6 @@ commercial-legal-uk/
 │   ├── matter-workspace/
 │   ├── stakeholder-summary/
 │   └── customize/
-└── hooks/hooks.json
 ```
 
 ## Notes
@@ -171,3 +170,7 @@ commercial-legal-uk/
 - NDA triage is built for self-serve by non-lawyers. GREEN means "route to signature." It does not negotiate.
 - Renewal tracking only knows about contracts that were reviewed through this plugin or bulk-loaded from the CLM. Contracts signed before you installed this need a one-time scan.
 - UK GDPR / DPA 2018 data processing terms are checked in every vendor agreement and SaaS review — not just flagged when a DPA is attached.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

@@ -1,7 +1,7 @@
 {
   "name": "privacy-legal-uk",
-  "version": "1.0.1",
-  "description": "UK data-protection workflows under UK GDPR and DPA 2018: DPIA generation, DPA review (Art.28 processor obligations), DSAR response within the 1-month statutory deadline, lawful-basis triage with Children's Code checks, PECR and NIS coverage, and ICO-focused regulatory gap analysis. Configured to your practice profile and regulatory footprint.",
+  "version": "1.0.2",
+  "description": "UK data-protection workflows under UK GDPR and DPA 2018: DPIA generation, DPA review (Art.28 processor obligations), DSAR response within the 1-month statutory deadline, lawful-basis triage with Children's Code checks, PECR and NIS coverage, and ICO-focused regulatory gap analysis. Configured to your practice profile and regulatory footprint. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },
@@ -10,6 +10,21 @@
   "license": "MIT",
   "displayName": "Privacy Legal UK",
   "category": "legal",
-  "keywords": ["uk-law", "legal", "uk-gdpr", "dpa-2018", "dpia", "dsar", "pecr", "ico", "data-protection"],
-  "tags": ["privacy", "data-protection", "uk-law", "legal"]
+  "keywords": [
+    "uk-law",
+    "legal",
+    "uk-gdpr",
+    "dpa-2018",
+    "dpia",
+    "dsar",
+    "pecr",
+    "ico",
+    "data-protection"
+  ],
+  "tags": [
+    "privacy",
+    "data-protection",
+    "uk-law",
+    "legal"
+  ]
 }

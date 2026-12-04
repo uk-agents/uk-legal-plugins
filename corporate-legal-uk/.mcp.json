@@ -48,17 +48,5 @@
       "title": "Definely",
       "description": "Live, deterministic access to contract structure — resolve definitions, validate cross-references, map dependencies, run structural diffs."
     }
-  },
-  "recommendedCategories": [
-    "legal-document-management",
-    "virtual-data-room",
-    "contract-review",
-    "board-governance",
-    "legal-research",
-    "legislation",
-    "case-law",
-    "documents",
-    "chat",
-    "email"
-  ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "name": "legal-clinic-uk",
-  "version": "1.0.1",
-  "description": "Runs UK law school clinics operating under SRA and BSB supervision rules — structured client intake, OSCOLA-annotated research roadmaps, jurisdiction-aware drafting for England & Wales, Scotland, and Northern Ireland, and semester handoffs — all gated through a supervising solicitor or barrister and the student practice framework.",
+  "version": "1.0.2",
+  "description": "Runs UK law school clinics operating under SRA and BSB supervision rules — structured client intake, OSCOLA-annotated research roadmaps, jurisdiction-aware drafting for England & Wales, Scotland, and Northern Ireland, and semester handoffs — all gated through a supervising solicitor or barrister and the student practice framework. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },

@@ -1,7 +1,7 @@
 {
   "name": "ai-governance-legal-uk",
-  "version": "1.0.1",
-  "description": "UK AI governance legal workflows: use case triage against your registry, AI impact assessments across UK regulatory regimes (ICO AI guidance, UK GDPR / DPA 2018, CMA AI guidance, FCA AI requirements, Online Safety Act 2023, DSIT pro-innovation framework, EU AI Act for UK companies selling to the EU). Covers England & Wales, Scotland, and Northern Ireland, with EU AI Act cross-border obligations for UK companies with EU exposure.",
+  "version": "1.0.2",
+  "description": "UK AI governance legal workflows: use case triage against your registry, AI impact assessments across UK regulatory regimes (ICO AI guidance, UK GDPR / DPA 2018, CMA AI guidance, FCA AI requirements, Online Safety Act 2023, DSIT pro-innovation framework, EU AI Act for UK companies selling to the EU). Covers England & Wales, Scotland, and Northern Ireland, with EU AI Act cross-border obligations for UK companies with EU exposure. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Documents and messages go to Slack and Google Drive only if you connect them and only when you ask. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },
@@ -10,6 +10,20 @@
   "license": "MIT",
   "displayName": "AI Governance Legal UK",
   "category": "legal",
-  "keywords": ["uk-law", "legal", "ai-governance", "ai-regulation", "uk-gdpr", "dpa-2018", "online-safety-act", "ai-impact-assessment"],
-  "tags": ["ai", "governance", "uk-law", "legal"]
+  "keywords": [
+    "uk-law",
+    "legal",
+    "ai-governance",
+    "ai-regulation",
+    "uk-gdpr",
+    "dpa-2018",
+    "online-safety-act",
+    "ai-impact-assessment"
+  ],
+  "tags": [
+    "ai",
+    "governance",
+    "uk-law",
+    "legal"
+  ]
 }

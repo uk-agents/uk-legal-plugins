@@ -195,9 +195,12 @@ legal-clinic-uk/
 ├── client-comms/                      # per-case communication logs
 │   └── [case-id]/
 │       └── log.md
-└── hooks/hooks.json
 ```
 
 ## Prerequisites
 
 Some features reference external integrations (document management, case management, legal research). These are not bundled — if you have an MCP server for one of these in your environment, the relevant features will use it. Without one, the plugin falls back to file upload and manual workflows. Run `/legal-clinic-uk:cold-start-interview --check-integrations` to see what's available in your environment.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

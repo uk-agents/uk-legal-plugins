@@ -122,3 +122,7 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/regulatory-l
 ## Configuration
 
 Your configuration is stored at `~/.claude/plugins/config/uk-legal-plugins/regulatory-legal-uk/CLAUDE.md` and survives plugin updates — you only run setup once.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

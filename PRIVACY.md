@@ -1,6 +1,6 @@
 # Privacy policy — UK Legal Plugins
 
-_Last updated: 1 December 2026_
+_Last updated: 2 December 2026_
 
 This policy covers the plugins in the `uk-legal-plugins` marketplace
 (ai-governance-legal-uk, commercial-legal-uk, corporate-legal-uk,
@@ -11,8 +11,8 @@ regulatory-legal-uk), published by uk-agents.
 ## What the plugins themselves do
 
 The plugins are Markdown skills, agent definitions and JSON configuration. They
-contain no executable code that runs on your machine, no hooks, no analytics and
-no telemetry. They do not send anything to uk-agents.
+contain no executable code, no hooks, no local MCP servers, no analytics and no
+telemetry. They do not send anything to uk-agents.
 
 The plugins store your settings locally. The `cold-start-interview` skill writes
 your practice profile to
@@ -49,11 +49,6 @@ Some plugins also list servers run by other companies: Slack, Google Drive, Box,
 DocuSign, Ironclad, iManage, Definely and Solve Intelligence. They connect only
 if you sign in to them, and each one's own privacy policy and your agreement with
 that provider govern the data it handles.
-
-### Local server
-
-employment-legal-uk lists a local BAILII server (`bailii-mcp`). It runs on your
-machine, only if you have installed it, and talks to bailii.org directly.
 
 ## Claude
 

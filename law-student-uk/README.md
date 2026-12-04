@@ -150,3 +150,7 @@ Your study profile at `~/.claude/plugins/config/uk-legal-plugins/law-student-uk/
 - SQE1 prep targets your weak FLK subjects from `~/.claude/plugins/config/uk-legal-plugins/law-student-uk/CLAUDE.md`. It will keep coming back to them.
 - Scotland: skills will flag where Scots law diverges from English law (contract, delict, land, criminal). If you are studying Scots law, set your jurisdiction in the practice profile.
 - Every content-generating skill flags when it's uncertain. Trust the flags more than the absence of flags — an unflagged rule is something I'm confident on; check your source anyway before an exam.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

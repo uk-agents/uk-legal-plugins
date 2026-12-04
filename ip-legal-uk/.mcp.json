@@ -36,14 +36,5 @@
       "title": "Google Drive",
       "description": "Search, read, and fetch documents from Google Drive."
     }
-  },
-  "recommendedCategories": [
-    "ip-management",
-    "legal-research",
-    "case-law",
-    "legislation",
-    "documents",
-    "chat",
-    "email"
-  ]
+  }
 }

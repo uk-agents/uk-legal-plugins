@@ -1,7 +1,7 @@
 {
   "name": "corporate-legal-uk",
-  "version": "1.0.1",
-  "description": "Runs M&A diligence at scale with cited tabular review under English law, builds disclosure letters and closing checklists, drafts board minutes and written resolutions in house format, and tracks entity compliance deadlines under the Companies Act 2006 across England & Wales, Scotland, and Northern Ireland. Covers UK takeover rules (Takeover Code / Panel), FCA/FSMA public company obligations, CMA merger control, Companies House filings, and PSC register management.",
+  "version": "1.0.2",
+  "description": "Runs M&A diligence at scale with cited tabular review under English law, builds disclosure letters and closing checklists, drafts board minutes and written resolutions in house format, and tracks entity compliance deadlines under the Companies Act 2006 across England & Wales, Scotland, and Northern Ireland. Covers UK takeover rules (Takeover Code / Panel), FCA/FSMA public company obligations, CMA merger control, Companies House filings, and PSC register management. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Documents and messages go to Slack, Google Drive, Box, iManage and Definely only if you connect them and only when you ask. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },
@@ -10,6 +10,20 @@
   "license": "MIT",
   "displayName": "Corporate Legal UK",
   "category": "legal",
-  "keywords": ["uk-law", "legal", "ma-diligence", "companies-act-2006", "companies-house", "takeover-code", "board-minutes", "psc-register"],
-  "tags": ["corporate", "ma", "uk-law", "legal"]
+  "keywords": [
+    "uk-law",
+    "legal",
+    "ma-diligence",
+    "companies-act-2006",
+    "companies-house",
+    "takeover-code",
+    "board-minutes",
+    "psc-register"
+  ],
+  "tags": [
+    "corporate",
+    "ma",
+    "uk-law",
+    "legal"
+  ]
 }

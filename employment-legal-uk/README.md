@@ -75,3 +75,7 @@ Your practice profile at `~/.claude/plugins/config/uk-legal-plugins/employment-l
 - Jurisdiction awareness is the whole point. The plugin knows Scotland uses different redundancy pay tables, Northern Ireland has a separate industrial tribunal system, and England & Wales is the default framework.
 - Termination review is NOT a replacement for the conversation with HR and the manager. It's a checklist that catches the thing everyone forgot.
 - Wage/hour Q&A cites the rule but flags close calls for human review. Classification decisions have consequences.
+
+## Data and privacy
+
+This plugin has no hooks, scripts or telemetry. Research lookups go to the MCP servers in `.mcp.json`; third-party connectors are used only if you connect them. Your practice profile and outputs stay on your machine. See the [privacy policy](https://github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md).

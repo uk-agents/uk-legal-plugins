@@ -1,7 +1,7 @@
 {
   "name": "litigation-legal-uk",
-  "version": "1.0.1",
-  "description": "Manages a UK litigation portfolio — matters, CPR deadlines, preservation notices, Letters Before Action, external solicitors and counsel — and does the work: claim charts (patent and civil under English law), chronologies, cross-examination prep, LPP logs, skeleton argument drafting. Adapts to how you work litigation in England & Wales, Scotland, and Northern Ireland: in-house, firm, or solo.",
+  "version": "1.0.2",
+  "description": "Manages a UK litigation portfolio — matters, CPR deadlines, preservation notices, Letters Before Action, external solicitors and counsel — and does the work: claim charts (patent and civil under English law), chronologies, cross-examination prep, LPP logs, skeleton argument drafting. Adapts to how you work litigation in England & Wales, Scotland, and Northern Ireland: in-house, firm, or solo. Data: research lookups (search terms, citations, company names) go to the UK Legal, GOV.UK and UK Due Diligence MCP servers run by uk-agents at *.fly.dev, which read public UK sources. Your practice profile and outputs stay on your machine. No telemetry. Privacy policy: github.com/uk-agents/uk-legal-plugins/blob/main/PRIVACY.md",
   "author": {
     "name": "uk-agents"
   },
@@ -10,6 +10,21 @@
   "license": "MIT",
   "displayName": "Litigation Legal UK",
   "category": "legal",
-  "keywords": ["uk-law", "legal", "cpr", "litigation", "lba", "skeleton-argument", "lpp", "claim-chart", "english-procedure"],
-  "tags": ["litigation", "cpr", "uk-law", "legal"]
+  "keywords": [
+    "uk-law",
+    "legal",
+    "cpr",
+    "litigation",
+    "lba",
+    "skeleton-argument",
+    "lpp",
+    "claim-chart",
+    "english-procedure"
+  ],
+  "tags": [
+    "litigation",
+    "cpr",
+    "uk-law",
+    "legal"
+  ]
 }

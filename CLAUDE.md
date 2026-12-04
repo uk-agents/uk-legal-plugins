@@ -2,7 +2,7 @@
 
 Guidance for working on this repo. `uk-legal-plugins` is a UK-jurisdiction
 legal plugin marketplace — 11 plugins, 140+ skills. Most work here is editing
-prompt content (skills, agents, hooks) or plugin metadata — not application code.
+prompt content (skills, agents) or plugin metadata — not application code.
 
 ## Target ecosystems
 
@@ -36,7 +36,6 @@ In `docs/`:
   skills/cold-start-interview/references/practice-profile-template.md
                                   # practice-profile TEMPLATE (see below)
   agents/<name>.md                # subagent definitions
-  hooks/hooks.json                # hook config (most plugins ship an empty stub)
   .gitignore
 references/                       # shared templates read by cold-start and dashboard skills
   company-profile-template.md     # shape of ~/.claude/plugins/config/uk-legal-plugins/company-profile.md
@@ -143,8 +142,11 @@ when the plugin is installed, and the plugin directory check flags it
 
 ### No undisclosed behaviour
 
-Do not ship debug or logging hooks, telemetry, or MCP servers a plugin's
-skills don't use. The directory security scan flags behaviour a plugin doesn't
+Do not ship hooks of any type, telemetry, local (stdio) MCP servers, or MCP
+servers a plugin's skills don't use. The org isn't Verified, so the directory
+refuses hooks, local MCP servers, scripts, and any file in a plugin folder that
+isn't Markdown, text, JSON, YAML or an image (no `.gitkeep`, no `CLAUDE.md`).
+`.mcp.json` may hold only `mcpServers` (no `recommendedCategories`). The directory security scan flags behaviour a plugin doesn't
 disclose or need ("Undisclosed behavior"). Anything a plugin sends off the
 machine must be listed in `PRIVACY.md` and the plugin README.
 
@@ -167,5 +169,3 @@ Each `plugin.json` carries `icon` (`./.claude-plugin/icon.png`, square PNG,
 
 - Per-plugin `.gitignore` files differ slightly across plugins. Probably
   intentional; ask before unifying.
-- `hooks/hooks.json` is missing in two plugins. Hooks are optional; the missing
-  files are not a bug.
