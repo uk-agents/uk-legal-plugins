@@ -11,7 +11,6 @@ description: >
   Trigger phrases: "leave tracker", "open leaves", "maternity status",
   "check leaves", "any leave deadlines".
 model: sonnet
-tools: ["Read", "Write", "mcp__*__query", "mcp__*__search", "mcp__*__list"]
 ---
 
 # Leave Tracker Agent

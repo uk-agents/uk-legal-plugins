@@ -196,7 +196,7 @@ Write the table in three formats:
 **CSV** (`.csv`, always):
 One file for the values, one companion file for the quotes and locations (`_sources.csv`).
 
-**Excel** (`.xlsx`) or **Google Sheets** — whichever the user works in. Ask; don't guess. Both follow the same workbook structure (see `references/excel-output.md` and `references/gsheets-output.md`). In the spreadsheet output:
+**Excel** (`.xlsx`) or **Google Sheets** — whichever the user works in. Ask; don't guess. Both follow the same workbook structure, set out below. In the spreadsheet output:
 - Each data column is paired with a hidden source column containing the quote and location. Cell comments (Excel) or notes (Sheets) on the visible column surface the quote on hover.
 - Colour code by state: white = answered, yellow = unclear or needs_review, gray = not_present.
 - A `Verified` column per data column, blank by default. The reviewer marks it.

@@ -7,7 +7,6 @@ description: >
   Trigger: "reg digest", "what's new from UK regulators", "regulatory update",
   or on schedule.
 model: sonnet
-tools: ["Read", "Write", "WebFetch", "mcp__uk-legal__*", "mcp__govuk__*", "mcp__uk-due-diligence__*", "mcp__*__slack_send_message"]
 ---
 
 # Reg Change Monitor Agent — UK

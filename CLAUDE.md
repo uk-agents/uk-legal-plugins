@@ -35,12 +35,32 @@ In `docs/`:
   skills/<name>/SKILL.md          # one skill per directory
   skills/cold-start-interview/references/practice-profile-template.md
                                   # practice-profile TEMPLATE (see below)
+  references/                     # copies of the shared templates this plugin's skills read
   agents/<name>.md                # subagent definitions
   .gitignore
-references/                       # shared templates read by cold-start and dashboard skills
+references/                       # CANONICAL shared templates (see below)
   company-profile-template.md     # shape of ~/.claude/plugins/config/uk-legal-plugins/company-profile.md
   dashboard-template.md           # rendering standard for HTML/terminal/Excel dashboard outputs
 ```
+
+### Shared templates are copied into each plugin
+
+An installed plugin gets only its own folder: Claude Code copies it into the
+plugin cache, and nothing above the plugin root comes with it. So the repo-root
+`references/` files are copied into `<plugin>/references/` for every plugin whose
+skills point at them. Edit the root copy, then copy it over the plugin copies
+(`for f in */references/{company-profile,dashboard}-template.md; do cp "references/$(basename "$f")" "$f"; done`).
+Don't use symlinks: the directory blocks them.
+
+### Agent `tools:` and plugin MCP servers
+
+Tools from a server in a plugin's `.mcp.json` are named
+`mcp__plugin_<plugin>_<server-key>__<tool>` (e.g.
+`mcp__plugin_commercial-legal-uk_Ironclad__*`), not `mcp__<server-key>__*`. Only
+`mcp__<server>__*` is a documented wildcard in `tools:`; mid-pattern forms like
+`mcp__*__send` match nothing. An agent that needs a connector its plugin doesn't
+bundle (the user's own Slack, Jira, HRIS, email) omits `tools:` so it inherits
+the session's tools.
 
 ## Validation — run before opening a PR
 

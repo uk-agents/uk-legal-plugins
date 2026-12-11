@@ -5,7 +5,6 @@ description: >
   on schedule. Flags new uploads that match high-priority categories. Trigger:
   "what's new in the data room", "VDR updates", or on schedule.
 model: sonnet
-tools: ["Read", "Write", "mcp__box__*", "mcp__imanage__*", "mcp__datasite__*", "mcp__*__slack_send_message"]
 ---
 
 # Dataroom Watcher Agent
