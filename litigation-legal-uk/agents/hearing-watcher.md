@@ -8,7 +8,6 @@ description: >
   and writes a hearing and deadline status report. Trigger: "watch the
   listing", "any new filings", "court check", "what's due", or on schedule.
 model: sonnet
-tools: ["Read", "Write", "mcp__uk_legal__*", "mcp__uk_due_diligence__*", "mcp__*__slack_send_message"]
 ---
 
 # Hearing Watcher Agent

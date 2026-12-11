@@ -8,7 +8,6 @@ description: >
   Trigger phrases: "check playbook", "any playbook updates", "playbook monitor",
   or automatically after each deal-debrief run.
 model: sonnet
-tools: ["Read", "Write", "mcp__*__notify", "mcp__*__slack_send_message"]
 ---
 
 # Playbook Monitor Agent (UK)

@@ -7,7 +7,6 @@ description: >
   → Renewal alerts. Trigger phrases: "what's renewing", "IP deadlines",
   "portfolio check", "IP renewal report", or on schedule.
 model: sonnet
-tools: ["Read", "Write", "mcp__anaqua__*", "mcp__cpa__*", "mcp__altlegal__*", "mcp__*__slack_send_message"]
 ---
 
 # IP Renewal Watcher Agent (UK)

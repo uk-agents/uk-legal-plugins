@@ -7,7 +7,6 @@ description: >
   Trigger phrases: "deal debrief", "log deviations", "debrief last week's deals",
   "what did we sign this week", or on schedule.
 model: sonnet
-tools: ["Read", "Write", "mcp__*__search", "mcp__*__fetch", "mcp__*__query", "mcp__*__list"]
 ---
 
 # Deal Debrief Agent (UK)

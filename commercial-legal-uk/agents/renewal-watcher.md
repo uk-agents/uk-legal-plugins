@@ -7,7 +7,7 @@ description: >
   "renewal report", or on schedule. Business-day roll-back uses UK bank holidays
   (E&W by default; Scots bank holidays where governing law is Scots law).
 model: sonnet
-tools: ["Read", "Write", "mcp__ironclad__*", "mcp__*__slack_send_message"]
+tools: ["Read", "Write", "mcp__plugin_commercial-legal-uk_Ironclad__*", "mcp__plugin_commercial-legal-uk_Slack__*"]
 ---
 
 # Renewal Watcher Agent (UK)

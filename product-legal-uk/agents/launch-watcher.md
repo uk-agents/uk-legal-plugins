@@ -6,7 +6,6 @@ description: >
   daily. Trigger: "what launches are coming", "what should I know about",
   "launch radar", or on schedule.
 model: sonnet
-tools: ["Read", "Write", "mcp__jira__*", "mcp__linear__*", "mcp__*__slack_send_message"]
 ---
 
 # Launch Watcher Agent (UK)
