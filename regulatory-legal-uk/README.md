@@ -4,9 +4,7 @@ Watches UK regulatory feeds, diffs new rules and statutory instruments against y
 
 ## Install
 
-```
-/plugin install regulatory-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `regulatory-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `regulatory-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 **Every output is a draft for attorney review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A lawyer reviews, verifies, and decides. Citations are tagged by source so you know which ones came from a research tool and which ones need checking. Privilege markers are applied conservatively so nothing waives by accident. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
 

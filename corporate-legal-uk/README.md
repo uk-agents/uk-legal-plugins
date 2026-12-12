@@ -4,9 +4,7 @@ In-house corporate counsel workflows across four practice areas: M&A deals under
 
 ## Install
 
-```
-/plugin install corporate-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `corporate-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `corporate-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 **Every output is a draft for solicitor/barrister review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A qualified lawyer reviews, verifies, and decides. Citations are tagged by source so you know which ones came from a research tool and which ones need checking. Legal professional privilege markers are applied conservatively so nothing waives by accident. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
 

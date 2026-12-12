@@ -4,9 +4,7 @@ In-house UK litigation counsel support for managing a portfolio of matters under
 
 ## Install
 
-```
-/plugin install litigation-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `litigation-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `litigation-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 Built for counsel who own many matters at once, most of which are run by external solicitors or instructed counsel (barristers). This plugin is a thinking partner, not a matter management system. If you have LawVu / SimpleLegal / Onit, this does not replace them — it sits alongside, as your structured reasoning layer.
 

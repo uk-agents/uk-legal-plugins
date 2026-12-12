@@ -4,9 +4,7 @@ UK intellectual property practice: trade marks, copyright, patents, designs, tra
 
 ## Install
 
-```
-/plugin install ip-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `ip-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `ip-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 **Key statutes:** Trade Marks Act 1994 (TMA 1994), Copyright, Designs and Patents Act 1988 (CDPA 1988), Patents Act 1977 (PA 1977), Registered Designs Act 1949 (as amended), Trade Secrets (Enforcement, etc.) Regulations 2018. Post-Brexit: UK and EU IP systems are now separate — UK trade marks at the IPO, EU trade marks at EUIPO, no automatic conversion for new applications.
 

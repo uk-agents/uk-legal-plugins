@@ -6,9 +6,7 @@ learned from your AI policy, a reference impact assessment, and your key vendor 
 
 ## Install
 
-```
-/plugin install ai-governance-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `ai-governance-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `ai-governance-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 Covers the UK's pro-innovation regulatory framework: ICO AI guidance, UK GDPR / DPA 2018 automated
 decision-making rights, CMA AI Foundation Models review, FCA AI model risk requirements, Online Safety Act 2023
