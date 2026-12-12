@@ -169,6 +169,16 @@ isn't Markdown, text, JSON, YAML or an image (no `.gitkeep`, no `CLAUDE.md`).
 `.mcp.json` may hold only `mcpServers` (no `recommendedCategories`). The directory security scan flags behaviour a plugin doesn't
 disclose or need ("Undisclosed behavior"). Anything a plugin sends off the
 machine must be listed in `PRIVACY.md` and the plugin README.
+Inside a plugin folder, don't show install or server commands (`/plugin install ...`,
+`npx ...`, `curl ... | sh`): the directory reads them as undisclosed code downloads.
+Link to the tool's own install docs instead.
+
+### Submitting to the directory
+
+The repo root is a marketplace, not a plugin, and holds files an unverified org
+can't ship (`CLAUDE.md`, `evals/*.py`). Submit each of the 11 plugin folders as its
+own plugin path. Each folder must stay free of `CLAUDE.md`, `CLAUDE.local.md`,
+`AGENTS.md`, `.claude/rules/` and `.py` files, with non-image text under 500 KiB.
 
 ### Directory listing fields
 

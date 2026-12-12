@@ -4,9 +4,7 @@ In-house and private-practice UK data-protection workflows under UK GDPR and the
 
 ## Install
 
-```
-/plugin install privacy-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `privacy-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `privacy-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 **Primary legislation:** UK GDPR (retained EU law, as amended) · Data Protection Act 2018 · Privacy and Electronic Communications Regulations 2003 (PECR) · Network and Information Systems Regulations 2018 · Online Safety Act 2023
 

@@ -4,9 +4,7 @@ Learning mode, not answer mode. Socratic drilling that asks YOU questions and pu
 
 ## Install
 
-```
-/plugin install law-student-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `law-student-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `law-student-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 Built for the UK legal education system: LLB, GDL (Graduate Diploma in Law / CPE), SQE1/SQE2, BPTC (Bar Professional Training Course), CILEx, and the Scottish Diploma in Professional Legal Practice (DPLP). Citations follow OSCOLA. Cases sourced from BAILII and legislation from legislation.gov.uk.
 

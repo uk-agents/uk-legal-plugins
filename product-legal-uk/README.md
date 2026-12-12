@@ -4,9 +4,7 @@ Product legal workflows for UK-based companies: launch review, marketing claims 
 
 ## Install
 
-```
-/plugin install product-legal-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `product-legal-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `product-legal-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 **Every output is a draft for legal professional review — cited, flagged, and gated — not a legal conclusion.** The plugin does the work: reads the documents, applies your playbook, finds the issues, drafts the memo. A solicitor or barrister reviews, verifies, and decides. Citations are tagged by source so you know which ones came from a research tool and which ones need checking. Privilege markers are applied conservatively so nothing waives by accident. Consequential actions — filing, sending, executing — are gated behind explicit confirmation.
 

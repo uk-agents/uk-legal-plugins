@@ -4,9 +4,7 @@
 
 ## Install
 
-```
-/plugin install legal-clinic-uk --marketplace uk-agents/uk-legal-plugins
-```
+Add `legal-clinic-uk` from the Claude plugin directory, or add the `uk-agents/uk-legal-plugins` marketplace and install `legal-clinic-uk` from it as described in Claude Code's [plugin install guide](https://code.claude.com/docs/en/plugins/install).
 
 A plugin for UK law school clinics — the institutions where law students, supervised by solicitors or barristers, provide free legal services to people who cannot afford representation. Housing, immigration, employment, family law, consumer protection, criminal defence, civil rights, benefits, debt.
 
