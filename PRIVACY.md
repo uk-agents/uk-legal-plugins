@@ -1,6 +1,6 @@
 # Privacy policy — UK Legal Plugins
 
-_Last updated: 2 December 2026_
+_Last updated: 14 December 2026_
 
 This policy covers the plugins in the `uk-legal-plugins` marketplace
 (ai-governance-legal-uk, commercial-legal-uk, corporate-legal-uk,
@@ -39,9 +39,13 @@ type into the public source the server reads from.
 
 These servers are hosted on Fly.io. They receive your tool arguments and the
 standard connection data any web server sees (IP address, time, user agent).
-They need no account, do not ask for personal data, and do not sell or share
-request data. Operational logs are kept only as long as needed to run and secure
-the service and are not used to identify users.
+Their request logs record the client IP address, time and response status, and
+the name and version of the AI client application (for example "claude-ai");
+they also keep per-tool call counts for reliability monitoring. Tool arguments
+and results are not written to logs. The servers need no account, do not ask
+for personal data, and do not sell or share request data. Operational logs are
+kept only as long as needed to run and secure the service and are not used to
+identify users.
 
 ### Third-party servers
 
